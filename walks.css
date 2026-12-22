@@ -1,0 +1,18 @@
+#walk .layout{grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:4%}
+#walkMap{position:relative;overflow:hidden;background:#f1efe5;border:1px solid #ddd9c8}
+#walkMap svg{display:block;width:100%;height:auto}
+.waypoint{cursor:pointer}
+.waypoint.chosen circle,.waypoint:hover circle{stroke:#ffcc67;stroke-width:5}
+#routeinfo h3{font:normal 32px PMingLiU,serif;margin:8px 0;color:var(--trail)}
+#routes [aria-pressed=true]{background:var(--trail);border-color:var(--trail)}
+.sequence{counter-reset:step;display:grid}
+.sequence button{position:relative;display:flex;align-items:center;gap:12px;padding:7px 4px;text-align:left;border-bottom:1px solid #deded7;line-height:1.6}
+.sequence button:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:27px;height:27px;flex:none;background:var(--trail);color:white;font:bold 14px Arial;border-radius:50%}
+.sequence button[aria-pressed=true]{font-weight:bold;color:var(--trail)}
+.sequence button[aria-pressed=true]:before{outline:3px solid #ffcc67}
+#guideWalk{font-size:19px;color:var(--trail);margin-bottom:15px;font-weight:bold}
+#places img{height:135px;margin:0 0 10px}
+.exitWalk{border-bottom:1px solid currentColor;color:#285645;padding:4px 0}
+.stopText{padding:10px;background:#edece3;font-size:15px}
+.stopText a{white-space:nowrap}
+@media(max-width:960px){#walkMap{margin-bottom:16px}#places:has(.sequence){max-height:none}#places img{display:none}}

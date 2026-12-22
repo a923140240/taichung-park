@@ -1,0 +1,33 @@
+.photo main{width:88%;max-width:1160px}
+.photo #cityhead{padding:52px 0 18px}
+#photoTabs{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:0 0 34px}
+#photoTabs button{font:inherit;color:#194532;border:1px solid #95aa9b;padding:10px 20px;cursor:pointer}
+#photoTabs button:hover,#photoTabs button[aria-pressed=true]{color:white;background:#184936}
+#shoot{display:grid;grid-template-columns:1.15fr 1fr;gap:4%;align-items:start;border-top:1px solid #b9c3b9;padding-top:32px}
+.photo #sunGuide h2,.photo h3{font:500 32px/1.45 Georgia,PMingLiU,serif;letter-spacing:.06em;margin:0 0 18px}
+.photo h3{font-size:22px}
+.shotImages figure{margin:0}
+.shotImages button{display:block;position:relative;cursor:zoom-in;width:100%;padding:0}
+.shotImages button span{position:absolute;bottom:10px;right:10px;border-radius:50%;width:36px;line-height:36px;background:#fffef7;color:#134334;font-size:22px}
+.shotImages img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.shotImages figcaption{font:14px/1.75 system-ui;color:#50645b;margin:8px 0 16px}
+.shotImages figure+figure{display:grid;grid-template-columns:34% 1fr;gap:16px;align-items:center;margin-bottom:18px}
+.shotImages a{color:#20503e}
+#stand{background:#edf1e9;padding:clamp(16px,2.1vw,32px)}
+#stand svg{display:block;width:100%;background:#fafbf6;color:#173e30;font-size:14px}
+#stand small{color:#496456;font:14px/1.6 system-ui;letter-spacing:0;margin:10px 0 20px}
+#stand dl{display:grid;grid-template-columns:3em 1fr;gap:14px 10px;line-height:1.7;font-size:16px}
+#stand dt{font-weight:bold;color:#1b503c}#stand dd{margin:0}
+#sunGuide{margin-top:56px;padding:32px 0 0;border-top:1px solid #b9c3b9}
+#lightCards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+#lightCards time{font:17px Georgia;color:#285341}
+#lightCards h3{margin-top:8px}
+#lightCards p{font-size:16px}
+#sunTrack{height:14px;margin:20px 0;background:linear-gradient(90deg,#f4b978,#f6dbab 8%,#b1d2df 15%,#b1d2df 74%,#ea965c 81%,#35445b 90%)}
+#photoModal{border:none;max-width:94vw;background:#faf9f4;padding:14px;color:#183e33}
+#photoModal::backdrop{background:#081710df}
+#photoModal img{display:block;max-width:86vw;max-height:73vh;margin:auto}
+#photoModal button{display:block;margin:0 0 10px auto;padding:8px 14px;color:white;background:#184936;cursor:pointer}
+#photoModal p{margin:10px 0 0}
+@media(max-width:850px){#shoot{display:block}#lightCards{grid-template-columns:1fr 1fr}#photoTabs button{flex:1 1 45%;padding:9px 5px;font-size:15px}.photo #cityhead{padding:28px 0 8px}.photo #sunGuide h2{font-size:26px}}
+@media(max-width:500px){#lightCards{grid-template-columns:1fr;gap:4px}.shotImages figure+figure{grid-template-columns:40% 1fr;gap:10px}}

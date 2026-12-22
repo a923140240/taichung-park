@@ -1,0 +1,33 @@
+#guide #filters.tabs{display:flex;flex-wrap:wrap;background:#f4eddf;border-radius:20px;gap:4px 8px;padding:14px;margin-bottom:4px}
+#guide #filters button{display:flex;align-items:center;gap:6px;font-size:14px;flex:0 1 auto;padding:7px 9px;color:#214738;border:0;background:transparent;border-radius:24px;letter-spacing:.03em}
+#guide #filters button:is(:hover,[aria-pressed=true]),.naturePanel button[aria-pressed=true]{background:#204d3e;color:white}
+#guide #filters button svg,#guide #places summary svg,#guide #pins button[data-kind]{width:24px;height:24px;padding:4px;border:0;box-shadow:none;border-radius:50%;color:white;flex:none}
+#guide #filters button svg{background:var(--tone)}
+#guide #pins button[data-kind]{border:1px solid white;box-shadow:0 1px 4px #0004;width:clamp(20px,2vw,27px);height:clamp(20px,2vw,27px);padding:3px}
+#guide #pins [data-kind="8"],#guide #places [data-kind="8"] svg{background:#b32636}
+#guide #pins [data-kind="9"],#guide #places [data-kind="9"] svg{background:#54802a}
+.liftNote{display:flex;align-items:center;gap:7px;font-size:13px;margin:8px 12px 20px;color:#595e55}.liftNote svg{width:18px}
+.natureGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px}
+.natureGrid article{display:flex;flex-direction:column;align-items:start;scroll-margin-top:100px}
+.natureGrid img,#places .naturePanel img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin-bottom:16px;border-radius:3px}
+.natureGrid h3{font-size:26px;margin:6px 0}.natureGrid i,.natureGrid div{font-size:14px;color:#406452}
+.natureGrid article>a{margin-top:auto;border-bottom:1px solid;color:#225641}
+.natureGrid .credit{margin-top:16px;font-size:12px;line-height:1.7}
+.naturePanel button{border:1px solid #c5d0c4;padding:6px 10px;margin:4px 5px 4px 0;border-radius:22px;font-size:14px}
+.naturePanel div{margin:10px 0}.naturePanel p:last-child{font-size:14px}
+@media(max-width:1000px){.natureGrid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.natureGrid{grid-template-columns:1fr;gap:36px}#guide #filters.tabs{padding:8px;gap:2px}#guide #filters button{font-size:13px;padding:7px 5px;gap:4px}#guide #filters button svg{width:20px;height:20px;padding:3px}}
+
+#guide .layout{display:block;width:100%;max-width:790px;margin-inline:auto}
+#guide #places:empty{display:none}
+#guide #places:not(:empty){max-height:none;margin-top:15px}
+#guideWalk{margin-top:14px}
+#guide #pins button::after{display:none!important}
+#guide #pins button.pavilionPin{transform:translate(-50%,4px);outline-offset:-2px}
+#mapBubble{position:absolute;z-index:8;box-sizing:border-box;width:min(285px,92%);max-height:46%;overflow:auto;overscroll-behavior:contain;padding:15px 18px;background:#fffdf6;color:#193e31;box-shadow:0 5px 22px #152c2240;border:1px solid #d9daca;border-radius:14px;font-size:14px;line-height:1.6}
+#mapBubble strong{display:block;padding-right:30px;font-size:16px}
+#mapBubble button{position:absolute;top:4px;right:5px;width:35px;height:35px;color:#214634;font-size:23px;background:none;border:0}
+#mapBubble p{margin:6px 0;font-size:14px}
+#mapBubble a{text-decoration:underline}
+#guide .naturePanel img{max-width:370px;margin-top:12px}
+@media(max-width:500px){#mapBubble{padding:10px 13px}#mapBubble p{font-size:13px}}
